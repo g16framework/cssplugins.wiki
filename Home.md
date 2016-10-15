@@ -6,11 +6,11 @@ The system generates clean HTML & CSS modular templates for [typography](http://
 
 ## ## ****Features****
 
-* *  Over 1500 unique inline class [plugins](http://g16framework.org/tools/g16reference).
-* *  100% CSS based code with zero javascript
-* *  25 different [utility modules](http://g16framework.org/components/) that can be used with any existing design.
-* *  Responsive and adaptive to all major screen resolutions.
-* *  A [template ](http://g16framework.org/templates/)base.
-* *  A code base editor that enables testing of all g16classes.
-* *  Scalable grid layout system
-* *  Cross Browser compatibility features with all major modern browsers.
+*  Over 1500 unique inline class [plugins](http://g16framework.org/tools/g16reference).
+*  100% CSS based code with zero javascript
+*  25 different [utility modules](http://g16framework.org/components/) that can be used with any existing design.
+*  Responsive and adaptive to all major screen resolutions.
+*  A [template ](http://g16framework.org/templates/)base.
+*  A code base editor that enables testing of all g16classes.
+*  Scalable grid layout system
+*  Cross Browser compatibility features with all major modern browsers.
