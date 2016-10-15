@@ -14,3 +14,27 @@ The system generates clean HTML & CSS modular templates for [typography](http://
 *  A code base editor that enables testing of all g16classes.
 *  Scalable grid layout system
 *  Cross Browser compatibility features with all major modern browsers.
+
+How to use
+
+For single plugins applications, download only the required css plugin and implement it as show below.
+The below sample shows the application of badge plugins
+~~~
+ <link href="badge.css" rel="stylesheet" />
+~~~
+
+For multiple requests, call the g16components.css, this file contains all the necessary plugins require to
+build website from scratch without writing a single line of code.
+Implementation
+~~~
+ <link href="g16components.css" rel="stylesheet" />
+~~~
+
+If the entire g16-library is downloaded instead, the implementation should be done as shown below.
+Note: The g16library comprise the 25 css plugins, the fonts class (web-base and google-fonts ), and the icons,
+~~~
+ <link href="g16library/css/badge.css" rel="stylesheet" />
+~~~
+~~~
+ <link href="g16library/css/components.css" rel="stylesheet" />
+~~~
